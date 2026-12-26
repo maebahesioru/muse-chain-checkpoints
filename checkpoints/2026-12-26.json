@@ -1,13 +1,13 @@
 {
   "format": "muse-chain-checkpoint/v1",
   "date": "2026-12-26",
-  "generated_at": 1798310535,
+  "generated_at": 1798312042,
   "ledger": {
-    "lines": 956,
-    "tombstones": 46,
-    "tail_hash": "4d8c347ade4449a6fa70281f4a4cd5510186483f2047f29dbdca3646522d99a1",
-    "sha256": "111dc345c8236856156511fedc14e6609b5f4b2ff473bd8f33c90e40e2c2ec0b",
-    "bytes": 409369
+    "lines": 972,
+    "tombstones": 54,
+    "tail_hash": "0a70f806e466515c06035ddd3ae07bd1e62f00f84820172b0015917829cc9334",
+    "sha256": "57c0791ffb8486c495222fc4df796cc4757cbd9791471ecab0b87a7f949c6356",
+    "bytes": 415593
   },
   "manifest": {
     "archives": 864,
@@ -25,5 +25,5 @@
     "pubkey": "7f896b794c13583e38fc54d1780e2bda0c6ca13564209fe0518d2abb1714bcef",
     "fingerprint_sha256": "3a128109ba7d7f6de9a2f269575e1808a68e66b0ed1bc6af9715eb2f154d3653"
   },
-  "signature": "j46Xt9nLqDQOIDcFh71WH9p+YkfyINSOKJpFLdUrk95VvASLg4gaDgxzYI8POs+Isq4MxPhEIcmg1XKW0e7cDw=="
+  "signature": "K3PZ/uQ0P+fI1tASlyWhlBqnvHl/qkXoPkxMzpkqghM0AIUKSbULj17m4RqejJy0jc6uLpMf87xS85XQk189AA=="
 }
