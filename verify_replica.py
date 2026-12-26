@@ -118,6 +118,21 @@ def main():
     page_files = 0
     if os.path.isdir(pages_dir):
         page_files = sum(1 for f in os.listdir(pages_dir) if f.endswith(".html"))
+    # tombstone 済み（最終行が tombstone）の id の実体が残っていないか。
+    # 残存は決定6（削除への応答義務）違反なので検証失敗として扱う
+    tomb_retained = []
+    if os.path.isdir(pages_dir):
+        for e in final.values():
+            if e["html_sha256"] == "" and os.path.exists(
+                    os.path.join(pages_dir, e["id"] + ".html")):
+                tomb_retained.append(e["id"])
+    # 台帳に無い id の .html が混ざっていないか（件数のみ記録する）
+    unknown_page_files = 0
+    if os.path.isdir(pages_dir):
+        known_ids = set(final.keys())
+        unknown_page_files = sum(
+            1 for f in os.listdir(pages_dir)
+            if f.endswith(".html") and f[:-5] not in known_ids)
 
     # --- blobs check (filename == sha256 of content)
     blobs_dir = os.path.join(replica, "blobs")
@@ -170,6 +185,9 @@ def main():
             "missing": page_missing,
             "hash_mismatch": page_bad,
             "html_files_on_disk": page_files,
+            "tombstoned_but_retained": len(tomb_retained),
+            "tombstoned_but_retained_sample": tomb_retained[:10],
+            "unknown_id_html_files": unknown_page_files,
             "match_rate": (page_ok / len(live)) if live else None,
             "missing_ids_sample": missing_ids[:10],
             "mismatch_ids_sample": bad_ids[:10],
@@ -194,6 +212,7 @@ def main():
     ok = (
         page_missing == 0 and page_bad == 0 and blob_bad == 0
         and res_present == res_total
+        and not tomb_retained
     )
     sys.exit(0 if ok else 1)
 
