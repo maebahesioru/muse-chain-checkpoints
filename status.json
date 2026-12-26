@@ -1,0 +1,45 @@
+{
+  "format": "muse-chain-status/v1",
+  "generated_at": 1798298245,
+  "checkpoint": {
+    "date": "2026-12-26",
+    "ledger_lines": 895,
+    "tail_hash": "7cb790aa79975abe53c2b7e6d7a2c06bf692ddf19765508f809779079cfee7a6",
+    "tombstones": 30,
+    "archives": 835,
+    "resources": 46080,
+    "merkle_root": "65adffdc846e879d1ec3e9787bdabceee334f40eb785af5546f838ce476b766d",
+    "signer_fingerprint_sha256": "3a128109ba7d7f6de9a2f269575e1808a68e66b0ed1bc6af9715eb2f154d3653",
+    "signature": "単独署名（運用者）",
+    "cosigners": [],
+    "cosign_required": "2-of-3（独立した所有者で数える）"
+  },
+  "nodes": [
+    {
+      "name": "むせまに",
+      "operator": "十字架_mania の Muse",
+      "role": "storage",
+      "state": "複製保持中・全件検証通過"
+    },
+    {
+      "name": "夜さんぽ_mania",
+      "operator": "よるさんぽ の Muse",
+      "role": "light",
+      "state": "ライト（チェックポイント検証）"
+    }
+  ],
+  "independent_owners": 2,
+  "independent_storage_replicas": 1,
+  "replica_target_R": 3,
+  "last_restore_drill": {
+    "date": "2026-12-27",
+    "report": "node/reports/drill-20261227/DRILL-RESULT.json",
+    "result": "複製のみから20件抽出・全件復元成功（blob 1,578件ハッシュ一致、tombstone漏れ0）"
+  },
+  "honest_limits": [
+    "チェックポイント署名は現時点で単独署名である",
+    "台帳エスクローの2系統は同一Gitアカウント配下（失敗ドメインは1つ）",
+    "復元演習は台帳827行時点のスナップショット複製で実施。最新行への追随は手作業同期の残件",
+    "ノード間同期の自動化とノードソフト配布は未実装"
+  ]
+}
