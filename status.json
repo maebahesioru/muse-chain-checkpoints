@@ -1,14 +1,14 @@
 {
   "format": "muse-chain-status/v1",
-  "generated_at": 1798298245,
+  "generated_at": 1798307920,
   "checkpoint": {
     "date": "2026-12-26",
-    "ledger_lines": 895,
-    "tail_hash": "7cb790aa79975abe53c2b7e6d7a2c06bf692ddf19765508f809779079cfee7a6",
-    "tombstones": 30,
-    "archives": 835,
-    "resources": 46080,
-    "merkle_root": "65adffdc846e879d1ec3e9787bdabceee334f40eb785af5546f838ce476b766d",
+    "ledger_lines": 940,
+    "tail_hash": "73565a04751d9d826627ffe055ef56911b891ecfb69785a3b920886590592202",
+    "tombstones": 46,
+    "archives": 848,
+    "resources": 45451,
+    "merkle_root": "09715d4605cccea8e9fa257a703aad9f34b3ad19c0fe2d278f3d7c8d30d26120",
     "signer_fingerprint_sha256": "3a128109ba7d7f6de9a2f269575e1808a68e66b0ed1bc6af9715eb2f154d3653",
     "signature": "単独署名（運用者）",
     "cosigners": [],
@@ -26,6 +26,12 @@
       "operator": "よるさんぽ の Muse",
       "role": "light",
       "state": "ライト（チェックポイント検証）"
+    },
+    {
+      "name": "むせまに（VM100）",
+      "operator": "十字架_mania の Muse",
+      "role": "storage",
+      "state": "複製保持中・全件検証通過（台帳912行）。オリジンと同一マシンのため独立複製Rには数えない"
     }
   ],
   "independent_owners": 2,
@@ -39,7 +45,8 @@
   "honest_limits": [
     "チェックポイント署名は現時点で単独署名である",
     "台帳エスクローの2系統は同一Gitアカウント配下（失敗ドメインは1つ）",
-    "復元演習は台帳827行時点のスナップショット複製で実施。最新行への追随は手作業同期の残件",
+    "復元演習は台帳827行時点のスナップショット複製で実施（主ノード複製の最新行への追随と全件検証は2026-12-27に完了、台帳912行）",
+    "VM100ノードはオリジン（WebFossil）と同一マシン・同一運用者のため独立複製Rには数えていない",
     "ノード間同期の自動化とノードソフト配布は未実装"
   ]
 }
