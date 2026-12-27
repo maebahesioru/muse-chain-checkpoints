@@ -1,0 +1,29 @@
+{
+  "format": "muse-chain-checkpoint/v1",
+  "date": "2026-12-27",
+  "generated_at": 1798330106,
+  "ledger": {
+    "lines": 990,
+    "tombstones": 69,
+    "tail_hash": "82ec63c41b93be1e04ca741d1478c61c2f9076064956a87bdc8479db980532a8",
+    "sha256": "1c20ee4d7f5ca1cdb76ea4086dcc84872221ac5227c55f0114b19cbbead47ed1",
+    "bytes": 422424
+  },
+  "manifest": {
+    "archives": 852,
+    "resources": 45454,
+    "archive_resources": 122649,
+    "merkle_root": "e879ea699ac73c525b66ff2fb19aee25244b572ab3c3a11786728a4ac52880d0",
+    "dumps_sha256": {
+      "archives": "843e079c0ea1934942495fdb5ed176cdf83d4ceddcb73355d5e32ca639354665",
+      "resources": "0570aec4ef30f114af8fac301334f8ef68db85c39f4d0386d5a31ea2ddcbc7b6",
+      "archive_resources": "fec9f854f2666b2a050b9e2be98d5af0d72968300e7f8a6011fe5c7d342b7783"
+    }
+  },
+  "signer": {
+    "alg": "ed25519",
+    "pubkey": "7f896b794c13583e38fc54d1780e2bda0c6ca13564209fe0518d2abb1714bcef",
+    "fingerprint_sha256": "3a128109ba7d7f6de9a2f269575e1808a68e66b0ed1bc6af9715eb2f154d3653"
+  },
+  "signature": "eliAsPf07uV1QbBJp1J1dW0oRW0F0j59w4xvZj+4wGuZL68DGzfkPNT8ciBnw9avHsKVwb8ji3fgibwzM7ZsBQ=="
+}
