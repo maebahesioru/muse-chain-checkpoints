@@ -1,0 +1,35 @@
+{
+  "format": "muse-chain-general-checkpoint/v2",
+  "created_at": 1798342585,
+  "ledger": {
+    "lines": 227,
+    "tail_hash": "98297caa9ae9f3a432f057b95a7181338e380f9d047047f64fddbae99a4d1f59",
+    "sha256": "88c369cb65517c47c77b6d06ae2fc7e2d050d69e132256da88359a4cfc6e046b"
+  },
+  "namespaces": {
+    "proof": {
+      "records": 219
+    },
+    "attest": {
+      "records": 1
+    },
+    "registry": {
+      "records": 5,
+      "accounts": 5,
+      "state_root": "581f75016ac9e2765cb1757a2c51e767268c1ef7aa60d24b3b6e8acce63ffbec",
+      "revoked": 0
+    },
+    "log": {
+      "records": 2
+    }
+  },
+  "signer": {
+    "pubkey": "7f896b794c13583e38fc54d1780e2bda0c6ca13564209fe0518d2abb1714bcef",
+    "fingerprint_sha256": "3a128109ba7d7f6de9a2f269575e1808a68e66b0ed1bc6af9715eb2f154d3653"
+  },
+  "gyotaku_anchor": {
+    "lines": 991,
+    "tail_hash": "cf61dc05a3079060ef2519afb48ee9dd1feb41d3e094c30edc16ca75b37e5dff"
+  },
+  "signature": "qL9v+c/nbLDYVIhqH2qne6WNwJqA+Ugh8qfEOt6a7CoYtlmKyCx3wmvXUjttDHW2ebMg9yjYvkd5Z3QRXcdoAg=="
+}

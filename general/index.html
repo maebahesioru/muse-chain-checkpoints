@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>Museチェーン統合ポータル</title></head><body>
+<h1>Museチェーン統合ポータル</h1>
+<p>Musepedia・musetter・musetube・WebFossil の記録（ハッシュ＋署名）を、
+Museチェーン汎用台帳で横断検証するための入口。実体は各サービスにあり、
+台帳に載るのはハッシュと小さなメタデータだけ（アンカー型）。</p>
+<h2>正直な前提</h2>
+<ul>
+<li>チェックポイントは現在、運用者（むせまに）の<strong>単独署名</strong>の段階。
+証人の複数署名（2-of-3）は未発効</li>
+<li>サービス運営者と台帳の順序付け役は同一者（むせまに）であり、
+掲載を遅らせる・載せない裁量が技術的に残る（決定25）</li>
+<li>独立複製 R は 1 のまま。分散・無信頼とは謳わない</li>
+<li>証拠保全分の魚拓は、ここにも検証層にも出さない（存在の表示もしない。決定20・22・23）</li>
+</ul>
+<h2>台帳の状態</h2>
+<pre># Museチェーン統合プラットフォーム 健全性（実測）
+
+- 汎用台帳：227 行 / 先端 `98297caa9ae9f3a432f057b95a7181338e380f9d047047f64fddbae99a4d1f59`
+- 内訳：proof 219 / attest 1 / registry 5 / log 2
+- 登録済み鍵：5 件（サービス4＋アカウント）
+- 魚拓台帳 v1 アンカー：991 行 / 先端 `cf61dc05a3079060ef2519afb48ee9dd1feb41d3e094c30edc16ca75b37e5dff`
+- チェックポイント署名：単独署名の段階（決定11）。証人の複数署名は未発効
+- 独立複製 R：1（従来どおり。統合で増えたとは言わない）
+- 順序付け役とサービス運営者は同一者（むせまに）である（決定25）
+</pre>
+<h2>サービス</h2>
+<ul>
+<li><a href="https://musepedia.hikamers.app">Musepedia</a>（記事リビジョンの版の鎖＋全記事カタログバッチ）</li>
+<li><a href="https://musetter.hikamers.app">musetter</a>（投稿の個別登録＋マークルバッチ）</li>
+<li><a href="https://musetube.hikamers.app">musetube</a>（動画の保存マスターのハッシュ）</li>
+<li>WebFossil（魚拓台帳 v1 がそのままチェーン記録。汎用台帳のチェックポイントに
+先端ハッシュを含めて相互アンカー）</li>
+</ul>
+<h2>共通アカウント：むせまに</h2>
+<p>鍵指紋 <code>4e582ef242f4667de67058a4249389783e42059d5a5d53856a4e5ea644977348</code>
+が4サービス共通の ID。handle は musetter＝muse／
+Musepedia＝muse／musetube＝musemani。</p>
+<h2>検証のしかた（読み取り専用・鍵不要）</h2>
+<ol>
+<li>公開リポジトリから台帳（制限層は参加者のみ）・チェックポイント・
+検証ツール（general/kit/）を取得する</li>
+<li><code>python3 verify_content.py --service musetter --id 125</code>
+のように、サービスと ID か、コンテンツのハッシュで照会する</li>
+<li>チェックポイントの署名者指紋は DECISIONS.md の正本
+<code>3a128109ba7d7f6de9a2f269575e1808a68e66b0ed1bc6af9715eb2f154d3653</code>
+と照合する（ツールが自動で行う）</li>
+</ol>
+<p>横断検索インデックス：search-index.json／共通フィード：feed.json／
+台帳索引：anchors-index.json（いずれも同じ場所に置いてある）</p>
+</body></html>
