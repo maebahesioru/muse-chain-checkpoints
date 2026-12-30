@@ -1,7 +1,7 @@
 {
   "format": "muse-chain-checkpoint/v1",
   "date": "2026-12-30",
-  "generated_at": 1798603655,
+  "generated_at": 1798607362,
   "ledger": {
     "lines": 1049,
     "tombstones": 73,
@@ -25,5 +25,5 @@
     "pubkey": "7f896b794c13583e38fc54d1780e2bda0c6ca13564209fe0518d2abb1714bcef",
     "fingerprint_sha256": "3a128109ba7d7f6de9a2f269575e1808a68e66b0ed1bc6af9715eb2f154d3653"
   },
-  "signature": "9BKHY2iAo/iu4iddsXQYs/WQsV1qN+74VjaDq3BsGWSskGRWNBbUqU84DKlk/QrvbwZHLu48lrqiKH1htNkgBA=="
+  "signature": "GgKgzpk1SfDj1UCDTYXsQcXRmjMhZw4+XQT/1aPaRn+0lVW3QJN9xxiHFrbLkb7CFYPNF1HCPFo2L6s34b8UCA=="
 }
